@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ساخت بارکد | ScanX</title>
+    <link rel="stylesheet" href="barcode.css">
+</head>
+<body>
+    <div class="container">
+
+        <header class="header">
+
+            <a href="../index.html" class="back-button">
+                ←
+            </a>
+
+        </header>
+
+        <main class="generator">
+            <div class="page-title">
+                <h2>بارکد خودت رو بساز</h2>
+                <p>اطلاعات موردنظر رو وارد کن و بارکد بساز.</p>
+
+
+            </div>
+
+            <section class="input-section">
+
+                <label for="barcodeText">
+                    متن یا عدد موردنظر
+                </label>
+
+                <input type="text" id="barcodeText"
+                 placeholder="مثلاً 123456789" >
+
+                 <p id="inputMessage" class="field-message"></p>
+
+                 <label for="barcodeType">
+                    نوع بارکد
+                 </label>
+
+                 <select  id="barcodeType">
+
+                    <option value="CODE128">Code 128</option>
+
+                    <option value="EAN13">EAN-13</option>
+
+                 </select>
+
+                 <p id="typeMessage" class="field-message"></p>
+
+                 <button id="generateBarcode">
+                    ساخت بارکد
+
+                 </button>
+
+            </section>
+
+
+
+            <section class="result-section">
+
+                <h3>نتیجه بارکد</h3>
+
+                <div id="barcodeResult">
+
+                    <p>بارکد شما اینجا نمایش داده می‌شود.</p>
+
+                </div>
+
+                <button id="downloadBarcode">
+                    دانلود بارکد
+
+
+                </button>
+
+                <p id="barcodeMessage"></p>
+
+                
+
+            </section>
+            
+
+        </main>
+
+
+    </div>
+
+
+    <!-- کتابخانه ساخت بارکد -->
+<script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
+
+<!-- فایل جاوااسکریپت خودمان -->
+<script src="barcode.js"></script>
+
+    
+</body>
+</html>

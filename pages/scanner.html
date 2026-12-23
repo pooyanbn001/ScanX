@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>اسکن بارکد | ScanX</title>
+
+    <link rel="stylesheet" href="scanner.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+
+            <a href="../index.html" class="back-button">
+                ←
+            </a>
+
+            <h1>اسکن بارکد</h1>
+
+        </header>
+
+        <main class="scanner">
+
+            <!-- عنوان صفحه -->
+            <div class="page-title">
+
+                <h2>بارکد را اسکن کن</h2>
+
+                <p>
+                    دوربین را مقابل QR Code یا بارکد قرار بده.
+                </p>
+
+            </div>
+
+            <!-- محل نمایش دوربین -->
+            <section class="camera-section">
+
+                <div id="qr-reader"></div>
+
+                <!-- وضعیت اسکن -->
+                <p id="scannerMessage">
+                    برای شروع اسکن، دکمه زیر را بزن.
+                </p>
+
+                <!-- نتیجه شناسایی سایت -->
+                <div id="scanStatus"></div>
+
+                <p id="scannedWebsite"></p>
+
+                <!-- دکمه‌های دوربین -->
+                <div class="camera-buttons">
+
+                    <button id="startScanner">
+                        شروع اسکن
+                    </button>
+
+                    <button id="stopScanner" disabled>
+                        توقف اسکن
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- کتابخانه اسکن بارکد -->
+    <script src="https://unpkg.com/html5-qrcode"></script>
+
+    <!-- فایل JavaScript -->
+    <script src="scanner.js"></script>
+
+</body>
+
+</html>

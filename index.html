@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="manifest" href="manifest.json">
+
+    <meta name="theme-color" content="#0b1120">
+    <title>ScanX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">▦</span>
+
+                <div>
+                    <h1>ScanX</h1>
+                    <p>دنیای بارکدها</p>
+                </div>
+
+
+
+            </div>
+
+
+
+        </header>
+
+
+        <main id="maincontent">
+
+            <section class="welcome-section">
+
+
+
+                <h2> 👋 سلام خوش اومدی</h2>
+                <p>بارکد موردنظرت رو اسکن یا ایجاد کن</p>
+
+
+
+            </section>
+
+
+            <section class="actions-section">
+
+                <div class="section-title">
+
+
+                    <h3>چه کاری میخوای انجام بدی؟</h3>
+
+
+                </div>
+
+                <a href="pages/scanner.html" class="action-card" >
+
+                    <div class="action-icon  scanner-icon">
+                        📷
+
+                    </div>
+
+                    <div class="action-info">
+
+                        <h3>اسکن بارکد</h3>
+                        
+                        <p>
+                            بارکد محصولات و QR Code رو اسکن کن.
+                        </p>
+                    </div>
+
+                    <span class="arrow">←</span>
+
+                </a>
+
+                <a href="pages/barcode.html" class="action-card">
+
+                    <div class="action-icon generator-icon">
+                         ▦
+
+                    </div>
+
+                    <div class="action-info">
+                        <h3>ساخت بارکد</h3>
+                        <p>
+                            بارکد یا QR Code اختصاصی بساز.
+                        </p>
+
+                    </div>
+
+                    <span class="arrow">←</span>
+
+                </a>
+
+            </section>
+
+            <section class="formats-section">
+                <h3>فرمت های پشتیبانی شده</h3>
+
+                <div class="formats-container">
+                    <span>QR Code</span>
+                    <span>EAN-13</span>
+                    <span>UPC-A</span>
+                    <span>Code 128</span>
+
+                </div>
+
+            </section>
+
+
+
+
+
+
+        </main>
+
+        <nav class="bottom-nav">
+
+            <a href="#" class="nav-item active" data-page="home">
+                <span>⌂</span>
+                <small>خانه</small>
+            </a>
+
+            <a href="pages/scanner.html" class="nav-item" data-page="scanner">
+                <span>▦</span>
+                <small>اسکن</small>
+            </a>
+
+            <a href="pages/barcode.html" class="nav-item" data-page="generator">
+                <span>✚</span>
+                <small>ساخت</small>
+            </a>
+
+        </nav>
+
+    </div>
+
+<!-- <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script src="https://unpkg.com/html5-qrcode"></script> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+
+
+
+    <script>
+    if ("serviceWorker" in navigator) {
+
+        window.addEventListener("load", function() {
+
+            navigator.serviceWorker.register("./service-worker.js")
+                .then(function() {
+                    console.log("ScanX PWA فعال شد.");
+                })
+                .catch(function(error) {
+                    console.error("Service Worker Error:", error);
+                });
+
+        });
+
+    }
+</script>
+
+
+
+</body>
+</html>
